@@ -1,8 +1,8 @@
 {
   "file": "Ultron.apk",
-  "version": "1.0.97",
+  "version": "1.0.142",
   "size": "90MB",
-  "sha256": "0df0601d78893ebbf2ad085637f751b6fd2ef8591632c5d2900a58bceafb3f6f",
+  "sha256": "e2440a27f82701059964e1f67dd36d441a3feda987bd93beab3ccccce4b25331",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "Tested on a phone emulator, all checks passing: NEW 'wake me up after 4 min' / reminders / alarms (Ultron wakes you himself: 'Boss, wake uppp!'). Fixed: silent 'Yes boss', endless 'Listening', apps opening by themselves (AI invented commands from silence), reels waking it, caller name late or after answering, 'Instagram' reading phone status. Obeys the boss's commands. FRIDAY in sync."
+  "whats_new": "Ultron now catches commands said right after his name and no longer risks a rare voice-engine crash."
 }
