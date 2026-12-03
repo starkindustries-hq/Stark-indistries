@@ -1,8 +1,8 @@
 {
   "file": "Ultron.apk",
-  "version": "1.0.149",
+  "version": "1.0.150",
   "size": "92MB",
-  "sha256": "3c61777edee1d0b1f863dfdca68fae08896e378d687945fa68e2d411aa18583f",
+  "sha256": "a6d6c5e5ceae9fe4c6dbf1a7551ab1718bc15d098f0e4296c3424e4dafebe83c",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "New: live weather under the clock, info cards beside the orb (weather, next event, battery, phone health, your usual commands), the orb glows amber to warn you (rain, low battery, meeting soon), and double-tap the orb to type."
+  "whats_new": "Fix: setup now accepts Google's new Gemini keys that start with AQ. Plus weather, info cards, warning mode and double-tap the orb to type."
 }
