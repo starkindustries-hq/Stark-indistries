@@ -1,8 +1,8 @@
 {
   "file": "Ultron.apk",
-  "version": "1.0.142",
-  "size": "90MB",
-  "sha256": "e2440a27f82701059964e1f67dd36d441a3feda987bd93beab3ccccce4b25331",
+  "version": "1.0.146",
+  "size": "92MB",
+  "sha256": "a32f96f9459ede80357eb55698ee777cd34dedbbd719b3b579c6f94ef4b6b907",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "Ultron now catches commands said right after his name and no longer risks a rare voice-engine crash."
+  "whats_new": "New: My profile with live animated backgrounds (pick one or use your own photo), a backup code to bring your memories to a new phone, stronger security, and Ultron hears commands better."
 }
