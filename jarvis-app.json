@@ -1,8 +1,8 @@
 {
   "file": "Jarvis.apk",
-  "version": "1.0.181",
+  "version": "1.0.182",
   "size": "92MB",
-  "sha256": "bc568e3b79e90cc8e07b725c87afff13eef7db4ba9d7dcc99c2fa6aa480b0862",
+  "sha256": "e488a7184d1a075b453da293ddef9999f1a7161eddfd6ec83097e623df479adc",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "New: My profile with live animated backgrounds (pick one or use your own photo), a backup code to bring your memories to a new phone, stronger security, and Jarvis hears commands better."
+  "whats_new": "New look: clock, date, your AI usage and profile on the main screen, a bottom menu, and the orb in Gold, Blue, Black or Platinum. Quick setup: add your own free Gemini key to unlock Jarvis (step-by-step inside)."
 }

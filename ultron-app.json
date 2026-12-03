@@ -1,8 +1,8 @@
 {
   "file": "Ultron.apk",
-  "version": "1.0.146",
+  "version": "1.0.147",
   "size": "92MB",
-  "sha256": "a32f96f9459ede80357eb55698ee777cd34dedbbd719b3b579c6f94ef4b6b907",
+  "sha256": "9507951710b6b36ea5a6455dfad828038253ce97c4ab4c6658cd88c3cb46a8a4",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "New: My profile with live animated backgrounds (pick one or use your own photo), a backup code to bring your memories to a new phone, stronger security, and Ultron hears commands better."
+  "whats_new": "New look: clock, date, your AI usage and profile on the main screen, a bottom menu, and the orb in Gold, Blue, Black or Platinum. Quick setup: add your own free Gemini key to unlock Ultron (step-by-step inside)."
 }
