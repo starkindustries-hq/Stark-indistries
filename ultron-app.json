@@ -1,8 +1,8 @@
 {
   "file": "Ultron.apk",
-  "version": "1.0.147",
+  "version": "1.0.149",
   "size": "92MB",
-  "sha256": "9507951710b6b36ea5a6455dfad828038253ce97c4ab4c6658cd88c3cb46a8a4",
+  "sha256": "3c61777edee1d0b1f863dfdca68fae08896e378d687945fa68e2d411aa18583f",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "New look: clock, date, your AI usage and profile on the main screen, a bottom menu, and the orb in Gold, Blue, Black or Platinum. Quick setup: add your own free Gemini key to unlock Ultron (step-by-step inside)."
+  "whats_new": "New: live weather under the clock, info cards beside the orb (weather, next event, battery, phone health, your usual commands), the orb glows amber to warn you (rain, low battery, meeting soon), and double-tap the orb to type."
 }
