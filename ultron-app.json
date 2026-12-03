@@ -1,8 +1,8 @@
 {
   "file": "Ultron.apk",
-  "version": "1.0.150",
+  "version": "1.0.153",
   "size": "92MB",
-  "sha256": "a6d6c5e5ceae9fe4c6dbf1a7551ab1718bc15d098f0e4296c3424e4dafebe83c",
+  "sha256": "d95c137391b5fc612ad2e1b5904926fcfbf9a4f3f03dadf37d2ba147f6c514ec",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "Fix: setup now accepts Google's new Gemini keys that start with AQ. Plus weather, info cards, warning mode and double-tap the orb to type."
+  "whats_new": "Fix: new memories are always backed up even if you leave the app right away, and the home cards no longer use battery in the background."
 }

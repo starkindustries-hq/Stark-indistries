@@ -1,8 +1,8 @@
 {
   "file": "Jarvis.apk",
-  "version": "1.0.185",
+  "version": "1.0.188",
   "size": "92MB",
-  "sha256": "0ac088149bf124851a331227b4520801a2175b504040cdc102548a78e3c69648",
+  "sha256": "3579d04f367ee355116d57d8cf8ddbf28c610c9151d7ceb275a11c78c2f659bb",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "Fix: setup now accepts Google's new Gemini keys that start with AQ. Plus weather, info cards, warning mode and double-tap the orb to type."
+  "whats_new": "Fix: new memories are always backed up even if you leave the app right away, and the home cards no longer use battery in the background."
 }
