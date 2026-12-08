@@ -1,8 +1,8 @@
 {
   "file": "Ultron.apk",
-  "version": "1.0.153",
+  "version": "1.0.160",
   "size": "92MB",
-  "sha256": "d95c137391b5fc612ad2e1b5904926fcfbf9a4f3f03dadf37d2ba147f6c514ec",
+  "sha256": "496081c3cd6342f6d83cf5fd8b0bd36f46c4e0a84f453f40dba9327b222eef43",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "Fix: new memories are always backed up even if you leave the app right away, and the home cards no longer use battery in the background."
+  "whats_new": "Fix: the voice assistant no longer opens apps on its own when the online ear mishears you."
 }

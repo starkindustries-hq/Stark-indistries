@@ -1,8 +1,8 @@
 {
   "file": "Jarvis.apk",
-  "version": "1.0.188",
+  "version": "1.0.196",
   "size": "92MB",
-  "sha256": "3579d04f367ee355116d57d8cf8ddbf28c610c9151d7ceb275a11c78c2f659bb",
+  "sha256": "c7b7182b107857d92cec790d6dacd586ea784b96f1ad1a2819f3182a0be4680a",
   "notes": "Android 8 or newer (64-bit). English + Hindi. Includes offline voice.",
-  "whats_new": "Fix: new memories are always backed up even if you leave the app right away, and the home cards no longer use battery in the background."
+  "whats_new": "Fix: the voice assistant no longer opens apps on its own when the online ear mishears you."
 }
