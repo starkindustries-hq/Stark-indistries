@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; media-src 'none'; object-src 'none'; frame-src 'none'; worker-src 'none'; manifest-src 'self'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="no-referrer">
+<title>ORVANTA Orbit · Live satellite tracker on a 3D globe | ORVANTA OFFICIAL</title>
+<meta name="description" content="ORVANTA Orbit: see where the ISS, Hubble and Indian satellites are right now on a live 3D globe, find the next ISS pass over your city, try the Orbit Lab and the Academy quiz. Free, no sign-up, no tracking.">
+<link rel="canonical" href="https://starkindustries-hq.github.io/Stark-indistries/orbit.html">
+<meta property="og:site_name" content="ORVANTA OFFICIAL">
+<meta property="og:title" content="ORVANTA Orbit · Live satellite tracker">
+<meta property="og:description" content="A live 3D globe of satellites, ISS passes over your city, an orbit lab and a space quiz. Free.">
+<meta property="og:image" content="https://starkindustries-hq.github.io/Stark-indistries/og.png">
+<meta property="og:url" content="https://starkindustries-hq.github.io/Stark-indistries/orbit.html">
+<meta name="theme-color" content="#03060C">
+<link rel="manifest" href="site.webmanifest">
+<link rel="icon" href="favicon-48.png" sizes="48x48">
+<link rel="icon" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="font" href="assets/fonts/InterDisplay-Bold.woff" type="font/woff" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/orbit.css">
+<script src="assets/orbit-data.js" defer></script>
+<script src="assets/orbit.js" defer></script>
+<script src="assets/guide.js" defer></script>
+</head>
+<body class="ob">
+<a class="skip" href="#tracker">Skip to the tracker</a>
+<div class="prog" id="prog" aria-hidden="true"></div>
+<header class="nav" id="nav">
+  <a class="wm" href="index.html" aria-label="ORVANTA home">ORVANTA</a>
+  <nav class="links" aria-label="Orbit">
+    <a href="#tracker">Tracker</a><a href="#directory">Directory</a><a href="#passes">ISS passes</a><a href="#lab">Lab</a><a href="#moon">To the Moon</a><a href="#academy">Academy</a>
+  </nav>
+  <div class="right">
+    <a class="b b1 sm" href="index.html#app">Get Jarvis app</a>
+    <a class="menuBtn" href="index.html">Home</a>
+  </div>
+</header>
+
+<main>
+<!-- 01 · live globe -->
+<section class="o-trk" id="tracker" aria-label="Live satellite tracker">
+  <span id="stark-orbit" class="o-anchor"></span>
+  <canvas class="o-globe" id="globe" aria-label="3D globe showing satellites. Drag to turn it, pinch or scroll with Ctrl to zoom, tap a satellite to select it."></canvas>
+  <div class="o-label" id="satLabel" aria-hidden="true"><i></i><span></span></div>
+  <div class="o-hero">
+    <p class="o-eye"><span class="o-badge" id="modeBadge"><i></i><span id="modeText">Loading orbits…</span></span><span id="utc">UTC --:--:--</span></p>
+    <h1 class="o-h1"><span class="o-l">The sky,</span> <span class="o-l o-s">live.</span></h1>
+    <p class="o-lead">Every satellite here moves in real time, worked out in your browser. Drag the globe, tap a satellite, follow the space station.</p>
+    <dl class="o-stats">
+      <div><dt>Tracking</dt><dd id="stCount">13</dd></div>
+      <div><dt>ISS speed</dt><dd><span id="stIss">27,600</span><small> km/h</small></dd></div>
+      <div><dt>ISS laps a day</dt><dd id="stOrbits">15.5</dd></div>
+    </dl>
+  </div>
+  <aside class="o-side" aria-label="Selected satellite">
+    <div class="o-card" id="card">
+      <p class="o-k"><i id="dDot"></i><span id="dCls">LEO</span> · <span id="dOp">NASA</span></p>
+      <h2 id="dName">ISS</h2>
+      <p class="o-full" id="dFull">International Space Station</p>
+      <dl class="o-grid">
+        <div><dt>Latitude</dt><dd id="dLat">—</dd></div>
+        <div><dt>Longitude</dt><dd id="dLon">—</dd></div>
+        <div><dt>Height</dt><dd id="dAlt">—</dd></div>
+        <div><dt>Speed</dt><dd id="dVel">—</dd></div>
+        <div><dt>One lap</dt><dd id="dPer">—</dd></div>
+        <div><dt>Over</dt><dd id="dOver">—</dd></div>
+      </dl>
+      <p class="o-what" id="dWhat"></p>
+      <div class="o-acts">
+        <button class="b bn sm" type="button" id="follow" aria-pressed="true" data-c="#3DF5FF">Following</button>
+        <button class="b b2 sm" type="button" id="toPasses">When can I see it?</button>
+      </div>
+    </div>
+    <div class="o-chips" id="chips" role="listbox" aria-label="Satellites"></div>
+  </aside>
+  <div class="o-ctl" aria-label="Globe controls">
+    <div class="o-seg" role="group" aria-label="Time speed">
+      <button type="button" data-warp="1" aria-pressed="true">Live</button><button type="button" data-warp="60">60×</button><button type="button" data-warp="600">600×</button>
+    </div>
+    <button type="button" class="o-ib" id="zIn" aria-label="Zoom in">+</button>
+    <button type="button" class="o-ib" id="zOut" aria-label="Zoom out">−</button>
+  </div>
+  <p class="o-note">Heights above 2,000 km are squeezed so GPS and geostationary satellites fit on screen.</p>
+</section>
+
+<!-- 02 · directory -->
+<section class="o-sec" id="directory">
+  <div class="o-head rv"><p class="o-n">02 · Directory</p><h2 class="o-h2">Every satellite, <em>one tap away.</em></h2><p class="o-p">Search by name, filter by orbit, sort by height. Tap a card to fly to it on the globe.</p></div>
+  <div class="o-tools rv">
+    <input class="o-search" id="search" type="search" placeholder="Search ISS, Hubble, NavIC…" aria-label="Search satellites" maxlength="40">
+    <div class="o-filters" role="group" aria-label="Orbit type">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="LEO">Low</button><button type="button" data-f="SSO">Polar</button><button type="button" data-f="MEO">Navigation</button><button type="button" data-f="GEO">Geostationary</button>
+    </div>
+    <button type="button" class="o-sort" id="sort" aria-label="Sort by height">Height ↑</button>
+  </div>
+  <div class="o-cards" id="cards"></div>
+</section>
+
+<!-- 03 · passes (new) -->
+<section class="o-sec" id="passes">
+  <div class="o-head rv"><p class="o-n">03 · Passes · new</p><h2 class="o-h2">When does it fly <em>over you?</em></h2><p class="o-p">Pick your city. ORVANTA Orbit works out the next times a satellite crosses your sky, and which ones you can see with your own eyes.</p></div>
+  <div class="o-pass rv">
+    <div class="o-pick">
+      <label>City<select id="city" aria-label="Your city"></select></label>
+      <label>Satellite<select id="pSat" aria-label="Satellite"></select></label>
+      <p class="o-tiny">We never ask for your location. The city list stays on this page.</p>
+    </div>
+    <ol class="o-plist" id="plist" aria-live="polite"></ol>
+  </div>
+</section>
+
+<!-- 04 · lab -->
+<section class="o-sec" id="lab">
+  <div class="o-head rv"><p class="o-n">04 · Orbit Lab</p><h2 class="o-h2">Build an orbit. <em>Watch physics work.</em></h2><p class="o-p">Pick a height. The lab works out how fast you must fly to stay up, and how long one lap takes.</p></div>
+  <div class="o-lab rv">
+    <canvas id="labCv" aria-hidden="true"></canvas>
+    <div class="o-labui">
+      <label class="o-range"><span>Height <b id="lAlt">420 km</b></span><input type="range" id="alt" min="0" max="1000" value="420" aria-label="Orbit height"></label>
+      <dl class="o-grid o-gbig">
+        <div><dt>Speed</dt><dd id="lVel">—</dd></div>
+        <div><dt>One lap</dt><dd id="lPer">—</dd></div>
+        <div><dt>Laps a day</dt><dd id="lDay">—</dd></div>
+        <div><dt>Compared</dt><dd id="lCmp">—</dd></div>
+      </dl>
+      <div class="o-presets" id="presets"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 · to the moon -->
+<section class="o-moon" id="moon" aria-label="Scroll from the ground to the Moon">
+  <div class="o-mstick">
+    <div class="o-sky" id="sky"></div>
+    <div class="o-earth" id="earthArc"></div>
+    <div class="o-luna" id="luna"></div>
+    <div class="o-mtxt">
+      <p class="o-n">05 · To the Moon</p>
+      <p class="o-alt"><span id="mAlt">0</span><small> km up</small></p>
+      <p class="o-mnow" id="mNow">You are on the ground. Keep scrolling.</p>
+    </div>
+    <ol class="o-rail" id="rail" aria-hidden="true"></ol>
+  </div>
+</section>
+
+<!-- 06 · academy -->
+<section class="o-sec" id="academy">
+  <div class="o-head rv"><p class="o-n">06 · Academy</p><h2 class="o-h2">10 questions. <em>Earn your wings.</em></h2><p class="o-p">Fast answers earn bonus XP. Streaks multiply it. Climb from Cadet to ORVANTA Legend and unlock badges.</p></div>
+  <div class="o-acad rv">
+    <div class="o-prof">
+      <p class="o-k">Rank <b id="lvlNum">1</b></p>
+      <h3 id="lvlName">Cadet</h3>
+      <div class="o-xp"><i id="xpFill"></i></div>
+      <p class="o-tiny"><span id="xpText">0 XP</span> · <span id="nextLvl">100 XP to Pilot</span></p>
+      <p class="o-tiny" id="best">Best score: —</p>
+      <div class="o-badges" id="badges"></div>
+    </div>
+    <div class="o-quiz" id="quiz" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="o-end">
+  <h2 class="o-h2">Want the sky <em>in your pocket?</em></h2>
+  <p class="o-p">Ask the Jarvis app "where is the space station?" in English or Hindi.</p>
+  <div class="o-acts o-center"><a class="b b1" href="index.html#app">Get Jarvis app</a><button class="b bn" type="button" data-guide="" data-c="#FFB547">Ask Jarvis about Orbit</button></div>
+</section>
+</main>
+
+<footer>
+  <span>© 2026 ORVANTA Technologies · Building the next generation</span>
+  <nav aria-label="Footer">
+    <a href="index.html">Home</a><a href="edith.html">E.D.I.T.H.</a><a href="privacy.html">Privacy</a>
+    <span id="credit">Orbit maths runs in your browser</span>
+  </nav>
+</footer>
+</body>
+</html>
