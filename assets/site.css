@@ -361,3 +361,11 @@ html,body{background:#050507}
  .og-fab{width:52px;height:52px;padding:0;justify-content:center}.og-fab .og-fl{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 }
 @media (prefers-reduced-motion:reduce){.og-core::after{animation:none}}
+
+/* phones: a quick flick rests at Jarvis and at the moment the Ultron text is fully shown, instead of flying past */
+.snap{position:absolute;left:0;width:1px;height:1px;pointer-events:none;opacity:0}
+.fall .snap.s2{top:calc((100% - 100vh) * .78)}
+@media (pointer:coarse){
+  html{scroll-snap-type:y proximity}
+  .jv,.fall .snap,.trust{scroll-snap-align:start;scroll-snap-stop:always}
+}

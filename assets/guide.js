@@ -1,3 +1,5 @@
+/* no framing: if another site loads this page inside a frame, the page refuses to show (stops click-hijacking) */
+(function () { try { if (window.top !== window.self) { document.documentElement.style.visibility = 'hidden'; window.top.location = window.self.location.href; } } catch (e) { document.documentElement.style.visibility = 'hidden'; } })();
 /* ORVANTA · Ask Jarvis — the website guide.
    Runs only in this browser: rule-based, no AI model, no server, nothing typed leaves the page.
    For personal work (calls, apps, hands-free) people get the Jarvis Android app. */

@@ -8,14 +8,16 @@ permissions:
 jobs:
   update:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@34e114876b0b11c390a56381ad16ebd13914f8d5   # v4.3.1, pinned so a hijacked tag can't run here
+      - uses: actions/setup-python@a26af69be951a213d495a4c3e4e4022e16d87065   # v5.6.0, pinned
         with:
           python-version: "3.12"
       - run: python tools/update_orbits.py
       - name: Commit if changed
         run: |
+          git diff --name-only | grep -qv '^orbits.json$' && { echo 'unexpected file changed'; exit 1; } || true
           git add orbits.json
           if git diff --cached --quiet; then echo "no change"; exit 0; fi
           git config user.name "orvanta-orbit-bot"

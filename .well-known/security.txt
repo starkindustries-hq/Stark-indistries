@@ -1,0 +1,5 @@
+# Found a security problem on ORVANTA's website or apps? Please tell us privately first.
+Contact: https://www.instagram.com/projectstark.in/
+Expires: 2027-12-31T00:00:00.000Z
+Preferred-Languages: en, hi
+Policy: The website collects no personal data. The apps never need your password, OTP or PIN.
